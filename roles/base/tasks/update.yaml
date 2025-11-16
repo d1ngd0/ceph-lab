@@ -1,0 +1,6 @@
+# Run update and upgrade with apt pacakge manager
+- name: apt update/upgrade
+  apt:
+    upgrade: yes
+    update_cache: yes
+    cache_valid_time: 86400

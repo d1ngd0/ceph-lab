@@ -1,0 +1,7 @@
+- name: main
+  hosts: all
+  tasks:
+  - name: Upgrade Things
+    ansible.builtin.include_role:
+      name: base
+      tasks_from: update

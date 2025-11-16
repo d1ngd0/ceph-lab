@@ -1,0 +1,12 @@
+- name: Add an ceph apt key
+  ansible.builtin.apt_key:
+    url: https://download.ceph.com/keys/release.asc
+    state: present
+
+- name: Install Ceph
+  ansible.builtin.apt:
+    update_cache: yes
+    state: present
+    pkg:
+    - ceph
+    - ceph-mds

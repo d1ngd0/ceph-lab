@@ -1,0 +1,14 @@
+all:
+  children:
+    mon:
+    lab:
+
+mon:
+  hosts:
+    ceph001.lxcnet:
+
+lab:
+  hosts:
+    ceph002.lxcnet:
+    ceph003.lxcnet:
+    ceph004.lxcnet:
